@@ -1,0 +1,15 @@
+revision: 7954bc5b74edb41146a31ba00e67f63894faa9e9
+total: 166
+root_landmarks:
+  - README
+file_groups:
+  - extension: .cpp
+    count: 40
+    kind: C++
+  - extension: .sh
+    count: 2
+    kind: shell
+  - extension: .png
+    count: 1
+    kind: PNG
+reproduce: git ls-tree -r --name-only <revision>

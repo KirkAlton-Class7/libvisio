@@ -1,0 +1,7 @@
+execution_id: INIT-6e316dd5124a
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:41+00:00"
+commit: 7954bc5b74edb41146a31ba00e67f63894faa9e9
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/libvisio
+observations: KirkAlton-Class7/libvisio contains 166 tracked paths in the analyzed source tree. The largest recognized file groups are C++ (40 .cpp files), shell (2 .sh files), PNG (1 .png files).
